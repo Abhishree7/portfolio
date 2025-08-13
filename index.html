@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="logo.png" class="logo">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-text">
+            <p>Software Developer Engineer</p>
+            <h1>Hi, I'm Abhishree Pappusetty</h1>   
+        </div>
+    </div>
+</div>
+<!-------about-------->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="picture.jpeg" alt="About Me">
+
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title"> About Me </h1>
+                <p> I am a passionate software developer with experience in building dynamic web applications. My expertise lies in full-stack development, and I am proficient in HTML, CSS, and JavaScript, React, Node.js and AWS (Lambda, SageMaker, Bedrock). I am also well-versed with developing AI agents using AWS. I enjoy creating user-friendly interfaces and optimizing web performance. </p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Full Stack development</span><br> HTML, CSS, Javascript, React, Node.js, Spring boot.</li>
+                        <li><span>Database</span><br>MySQL, MongoDB</li>
+                        <li><span>AWS services</span><br>Lambda, SageMaker, Bedrock, EC2, CloudFormation, CloudWatch</li>
+                        <li><span>Version Control Tools</span><br>Git, GitHub, Jira</li>
+                        <li><span>Machine Learning</span><br>Linear-logistic regression, Clustering, SVM, PCA, Random Forest</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                <ul>
+                    <li><span>Technical Specialist(Software Developer)</span><br> George Washington University <br> October 2022- Present<br>Developed an AI-driven IT ticket automation system used by 1,000+ university staff and students, reducing issue
+                    resolution time by 65% through intelligent ticket classification, real-time status tracking, and smart routing using LLM
+                    APIs via Amazon Bedrock, achieving over 90% classification accuracy.
+                    • Designed and maintained full-stack enterprise web applications using Java 11, Spring Boot, Hibernate, and React.js to
+                    support academic scheduling, grading, and advising workflows—resulting in a 30% improvement in system uptime and reliability. 
+                    </li>
+                    <li><span>Software Engineer</span><br>Hexaware Technologies<br>January 2021-June 2022 <br>Designed and developed scalable RESTful APIs using Java, Spring Boot, and Microservices architecture to automate billing
+                    workflows for enterprise B2B/B2C platforms, reducing manual intervention by 40% and improving data accuracy across
+                    systems.
+                    • Modernized legacy monolithic billing systems into a cloud-native microservices framework using AWS Lambda, Step
+                    Functions, CDK, and CloudFormation, significantly enhancing scalability, reliability, and deployment velocity.
+                    • Engineered complex relational data models and optimized SQL queries to support core billing operations such as payment
+                    processing, invoicing, and credit checks, ensuring high-performance data integration with internal and external APIs.</li>
+                
+                </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>George Washington University</span><br> Master of Science in Computer Science <br> August 2022-May 2024</li>
+                        <li><span>SRM University</span><br>Bachelor of Technology in Computer Science <br> August 2018-May 2022</li>
+                        
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+<!-------portfolio-------->
+<div id="portfolio">    
+    <div class="container">
+        <h1 class="sub-title">Portfolio</h1>
+        <div class="work-list">
+            <div class="work-item">
+                <h3>AI-driven IT Ticket Automation</h3>
+                <p>Developed an AI-driven IT ticket automation system that reduced issue resolution time by 65%.</p>
+            </div>
+            <div class="work-item">
+                <h3>Full Stack Enterprise Web Application</h3>
+                <p>Designed and maintained full-stack enterprise web applications to support academic scheduling and grading workflows.</p>
+            </div>
+            <div class="work-item">
+                <h3>Cloud-native Microservices Framework</h3>
+                <p>Modernized legacy billing systems into a cloud-native microservices framework using AWS services.</p>
+            </div>
+        </div>
+</div>
+<script>
+    var tablinks= document.getElementsByClassName("tab-links");
+    var tabcontents= document.getElementsByClassName("tab-contents");
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+
+    }
+</script>
+</body>
+</html>
